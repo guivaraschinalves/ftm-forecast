@@ -1,0 +1,29 @@
+{
+  "nota": "Pesos de 0 a 3, revistos a cada trimestre conforme a leitura de cenário e a PTC/BCB. Peso 0 tira o indicador do impulso (ele continua no semáforo).",
+  "pesos_impulso": {
+    "cred_livre_real": 1,
+    "cred_livre_pf_real": 1,
+    "cred_direcionado_real": 1,
+    "juros_pj_livre_inv": 1,
+    "juro_real_ex_ante_inv": 1,
+    "m1_real": 1,
+    "fgv_expect_consumidor": 1,
+    "fgv_expect_empresarial": 1,
+    "fgv_conf_industria": 1,
+    "pim_duraveis": 1,
+    "pim_bens_capital": 1,
+    "pmc_varejo": 1,
+    "vendas_veiculos": 1,
+    "pim_nao_duraveis": 1
+  },
+  "parametros": {
+    "zona_neutra_z": 0.5,
+    "min_historico_meses": 24,
+    "janela_padronizacao_meses": null,
+    "min_indicadores": 4,
+    "metodo_nivel": "mm24",
+    "hp_lambda": 14400,
+    "meses_confirmacao": 2,
+    "inicio_saida": "2012-01-01"
+  }
+}
